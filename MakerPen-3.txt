@@ -1,0 +1,160 @@
+{
+   "Permissions" : [
+      {
+         "Override" : true,
+         "Permission" : "CAN_SAVE_INVENTIONS",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_EDIT_ROOM_ROLES",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_INVITE",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_TALK",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_PRINT_PHOTOS",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_START_GAMES",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_SELF_REVIVE",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "AUTO_ASSIGNED_GAME_ROLES",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : ""
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_CHANGE_GAME_MODE",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_USE_MAKER_PEN",
+         "Role" : 0,
+         "Type" : 1,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_USE_DELETE_ALL_BUTTON",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_SAVE_INVENTIONS",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "DISABLE_MIC_AUTO_MUTE",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_END_GAMES_EARLY",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_USE_SHARE_CAM",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_SPAWN_INVENTIONS",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_SPAWN_CONSUMABLES",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_USE_ROOM_RESET_BUTTON",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_INVITE",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_PRINT_PHOTOS",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_START_GAMES",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      },
+      {
+         "Override" : true,
+         "Permission" : "CAN_SPAWN_CONSUMABLES",
+         "Role" : 0,
+         "Type" : 0,
+         "Value" : "True"
+      }
+   ],
+   "PhotonAccessToken" : "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiIzODI0Nzk4NSIsImF1ZCI6IjRlNzFjMTIyLTM5ZTYtNDI4YS1hMzViLThhOTNmMWQ5YjMwZCJ9.Wp0fNfAzwHGDR_b49p29IK0KpcwSi3Nw9l5eQMzXGEk",
+   "RoomInstanceId" : 3396663275766750989
+}
